@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f1117" />
+    <meta name="description" content="Brain Dump — a calm space for your ideas." />
+    <title>Brain Dump</title>
+    <script>
+      (() => {
+        const savedTheme = localStorage.getItem('brain-dump-theme');
+        const theme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : 'dark';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Brain Dump home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>brain dump</span>
+      </a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode">
+        <span class="theme-toggle-icon" aria-hidden="true">☼</span>
+        <span class="theme-toggle-label">Light mode</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Your ideas, in one place</p>
+        <h1 id="page-title">Make space for<br /><em>what’s next.</em></h1>
+        <p class="hero-copy">Capture the thoughts worth keeping, without getting in their way.</p>
+      </section>
+
+      <section class="workspace" aria-label="Brain dump workspace">
+        <div class="workspace-heading">
+          <div>
+            <p class="section-kicker">Recent thoughts</p>
+            <h2>A little room to think.</h2>
+          </div>
+          <span class="thought-count">03 notes</span>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card note-card-featured">
+            <div class="note-card-top"><span class="note-dot" aria-hidden="true"></span><span>Today · 9:42 AM</span></div>
+            <h3>Small steps still move you forward.</h3>
+            <p>Progress doesn’t need to be loud to count. Keep showing up for the next small thing.</p>
+            <span class="note-tag">perspective</span>
+          </article>
+          <article class="note-card">
+            <div class="note-card-top"><span class="note-dot note-dot-coral" aria-hidden="true"></span><span>Yesterday · 4:18 PM</span></div>
+            <h3>Things to explore</h3>
+            <p>Read more long-form essays. Take the scenic route. Ask better questions.</p>
+            <span class="note-tag">list</span>
+          </article>
+          <article class="note-card note-card-new" aria-label="Create a new note">
+            <span class="plus" aria-hidden="true">+</span>
+            <h3>Start a new thought</h3>
+            <p>There’s no wrong place to begin.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Made for the in-between moments.</span>
+      <span class="footer-line" aria-hidden="true"></span>
+      <span>2024</span>
+    </footer>
+  </body>
+</html>
