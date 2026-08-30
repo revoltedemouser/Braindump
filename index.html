@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f0e8" />
+    <title>Soft Signal — Creative playground</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Soft Signal home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>soft signal</span>
+        </a>
+        <p class="eyebrow">A tiny room for good ideas <span aria-hidden="true">↗</span></p>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="kicker">Creative playground <span>✦</span></p>
+          <h1 id="page-title">Make a little<br /><em>space</em> for wonder.</h1>
+        </div>
+        <p class="intro-copy">A quiet collection of small prompts, color, and momentum. Change the room until something clicks.</p>
+      </section>
+
+      <section class="playground" aria-label="Interactive playground">
+        <article class="prompt-card" id="prompt-card">
+          <div class="card-topline">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="prompt-category">MORNING NOTE · 01</span>
+            <span class="card-number" id="prompt-number">01 / 04</span>
+          </div>
+          <div class="prompt-content">
+            <p class="prompt-label">Try this</p>
+            <p class="prompt-text" id="prompt-text">Describe the color of a sound you heard today.</p>
+            <p class="prompt-detail" id="prompt-detail">No right answers. Just notice what arrives.</p>
+          </div>
+          <div class="card-footer">
+            <button class="button button-dark" id="shuffle-button" type="button">
+              <span>Shuffle prompt</span>
+              <span class="button-icon" aria-hidden="true">↻</span>
+            </button>
+            <span class="shortcut">or press <kbd>space</kbd></span>
+          </div>
+        </article>
+
+        <aside class="control-panel" aria-label="Playground controls">
+          <div class="score-block">
+            <div class="score-label"><span class="spark-icon" aria-hidden="true">✦</span> Sparks collected</div>
+            <div class="score-row">
+              <span class="score" id="score" aria-live="polite">08</span>
+              <button class="button button-add" id="spark-button" type="button"><span>+ Add spark</span></button>
+            </div>
+            <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+            <p class="microcopy" id="score-caption">A small start is still a start.</p>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="theme-block">
+            <div class="section-heading">
+              <span>Change the light</span>
+              <span class="section-count">03 moods</span>
+            </div>
+            <div class="theme-options" role="group" aria-label="Choose a color mood">
+              <button class="theme-option is-active" data-theme="linen" type="button" aria-pressed="true"><span class="theme-swatch swatch-linen" aria-hidden="true"></span><span>Linen</span></button>
+              <button class="theme-option" data-theme="mint" type="button" aria-pressed="false"><span class="theme-swatch swatch-mint" aria-hidden="true"></span><span>Mint tea</span></button>
+              <button class="theme-option" data-theme="peach" type="button" aria-pressed="false"><span class="theme-swatch swatch-peach" aria-hidden="true"></span><span>Peach skin</span></button>
+            </div>
+          </div>
+
+          <button class="reset-button" id="reset-button" type="button"><span aria-hidden="true">↺</span> Reset playground</button>
+        </aside>
+      </section>
+
+      <footer class="footer-note">
+        <span>Made for the in-between moments</span>
+        <span class="footer-line" aria-hidden="true"></span>
+        <span id="activity-message" role="status">Everything is ready when you are.</span>
+      </footer>
+    </main>
+  </body>
+</html>
